@@ -1,0 +1,9 @@
+{
+    "name": "barakah/task8-custom-mvc",
+    "description": "Task 8: Custom PHP MVC Architecture",
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/"
+        }
+    }
+}
